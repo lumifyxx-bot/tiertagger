@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "froschstiertagger",
+  "version": "${version}",
+  "name": "Froschs Tiertagger",
+  "description": "Zeigt die Tiers eines Spielers aus MCTiers, PvPTiers, SubTiers und PvPHQ in einem Fenster.",
+  "license": "All-Rights-Reserved",
+  "icon": "assets/froschstiertagger/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "frosch.tiertagger.FroschsTiertaggerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
